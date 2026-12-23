@@ -1,34 +1,42 @@
-# BiblioGest - Gestion de bibliothèque
+# Gestion de bibliothèque
 
-Projet réalisé avec Laravel 12 et Vue.js.
+Application web pour gérer les livres, les adhérents, les emprunts et les retours d’une bibliothèque.
 
 ## Fonctionnalités
-- Connexion de l'administrateur
-- Gestion des livres (ajout, modification, suppression, recherche)
-- Gestion des adhérents (ajout, modification, suppression, recherche)
-- Emprunts et retours, avec mise à jour du stock
-- Tableau de bord avec statistiques
 
-## Installation
-1. composer install
-2. npm install
-3. copy .env.example .env
-4. php artisan key:generate
-5. Créer la base MySQL `bibliotheque_laravel` dans phpMyAdmin
-6. Régler la section DB_ du fichier .env (voir ci-dessous)
-7. php artisan migrate
-8. php artisan db:seed
-9. npm run build
-10. php artisan serve
+- Connexion administrateur
+- Gestion des livres et des adhérents
+- Enregistrement des emprunts et des retours
+- Recherche, modification et suppression
 
-## Réglages de la base de données (.env)
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=bibliotheque_laravel
-DB_USERNAME=root
-DB_PASSWORD=
+## Outils utilisés
 
-## Compte administrateur (test)
-- Email : admin@biblio.com
-- Mot de passe : admin123
+Laravel 12 (PHP 8.2), Vue.js, Vite et MySQL.
+
+## Aperçu de l’application
+
+![Capture 1 de l’application](captures/img1.png)
+
+![Capture 2 de l’application](captures/img2.png)
+
+![Capture 3 de l’application](captures/img3.png)
+
+![Capture 4 de l’application](captures/img4.png)
+
+![Capture 5 de l’application](captures/img5.png)
+
+## Installation en local
+
+1. Télécharger le projet, puis ouvrir un terminal dans son dossier.
+2. Installer les dépendances : `composer install` puis `npm install`.
+3. Copier `.env.example` sous le nom `.env`.
+4. Créer une base MySQL `bibliotheque_laravel` et renseigner la connexion dans `.env`.
+5. Lancer `php artisan key:generate`, puis `php artisan migrate`.
+6. Préparer l’interface : `npm run build`.
+7. Démarrer l’application : `php artisan serve`.
+
+Un compte administrateur doit être créé avant la première connexion.
+
+## Autrice
+
+Samirath Kora Zaki, étudiante en Licence 3 Sécurité des Systèmes et Réseaux Informatiques.
